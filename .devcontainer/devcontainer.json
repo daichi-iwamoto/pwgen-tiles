@@ -1,0 +1,5 @@
+{
+  "name": "pwgen-tiles",
+  "image": "node:26-trixie",
+  "remoteUser": "node"
+}
